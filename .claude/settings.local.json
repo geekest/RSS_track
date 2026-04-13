@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(sudo chown:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx tsx:*)",
+      "Bash(chmod +x /Users/WANGHONGWEI/Claude/RSS_track/run.sh)",
+      "Bash(launchctl load:*)",
+      "Bash(launchctl list:*)"
+    ]
+  }
+}
